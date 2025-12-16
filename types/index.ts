@@ -34,13 +34,57 @@ export interface Item {
   notesDE?: string;
 }
 
+export type ItemRecommendation = "sell" | "recycle" | "keep" | "all";
+
 export interface FilterState {
   search: string;
   category: ItemCategory | "all";
   rarity: ItemRarity | "all";
+  recommendation: ItemRecommendation;
   showWeapons: boolean;
   showBlueprints: boolean;
 }
+
+// Get recommendation for an item based on its category
+export function getItemRecommendation(category: ItemCategory): "sell" | "recycle" | "keep" {
+  if (category === "trinket") return "sell";
+  if (category === "recyclable") return "recycle";
+  return "keep";
+}
+
+export const RECOMMENDATION_CONFIG: Record<"sell" | "recycle" | "keep", { 
+  en: string; 
+  de: string; 
+  color: string; 
+  bgColor: string;
+  borderColor: string;
+  icon: string;
+}> = {
+  sell: { 
+    en: "Safe to Sell", 
+    de: "Verkaufen", 
+    color: "text-green-400", 
+    bgColor: "bg-green-500/20",
+    borderColor: "border-green-500/30",
+    icon: "💰"
+  },
+  recycle: { 
+    en: "Recycle", 
+    de: "Recyceln", 
+    color: "text-cyan-400", 
+    bgColor: "bg-cyan-500/20",
+    borderColor: "border-cyan-500/30",
+    icon: "♻️"
+  },
+  keep: { 
+    en: "Keep for Crafting", 
+    de: "Behalten", 
+    color: "text-orange-400", 
+    bgColor: "bg-orange-500/20",
+    borderColor: "border-orange-500/30",
+    icon: "🔧"
+  },
+};
 
 export const CATEGORY_LABELS: Record<ItemCategory, { en: string; de: string }> = {
   recyclable: { en: "Recyclable", de: "Recycelbar" },

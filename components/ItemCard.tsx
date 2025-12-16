@@ -1,6 +1,6 @@
 "use client";
 
-import { Item, CATEGORY_LABELS, RARITY_LABELS, RARITY_COLORS, SAFE_TO_SELL_CATEGORIES } from "@/types";
+import { Item, CATEGORY_LABELS, RARITY_LABELS, RARITY_COLORS, getItemRecommendation, RECOMMENDATION_CONFIG } from "@/types";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { ItemImage } from "./ItemImage";
 
@@ -17,7 +17,8 @@ export function ItemCard({ item }: ItemCardProps) {
   const categoryLabel = language === "de" ? CATEGORY_LABELS[item.category].de : CATEGORY_LABELS[item.category].en;
   const rarityLabel = language === "de" ? RARITY_LABELS[item.rarity].de : RARITY_LABELS[item.rarity].en;
   
-  const isSafeToSell = SAFE_TO_SELL_CATEGORIES.includes(item.category);
+  const recommendation = getItemRecommendation(item.category);
+  const recConfig = RECOMMENDATION_CONFIG[recommendation];
 
   return (
     <div
@@ -53,15 +54,9 @@ export function ItemCard({ item }: ItemCardProps) {
               <h3 className="text-lg font-semibold text-slate-100 group-hover:text-cyan-400 transition-colors truncate">
                 {itemName}
               </h3>
-              {isSafeToSell ? (
-                <span className="px-2 py-0.5 text-xs font-medium bg-green-500/20 text-green-400 rounded-full border border-green-500/30 whitespace-nowrap">
-                  {t("Sell ✓", "Verkaufen ✓")}
-                </span>
-              ) : (
-                <span className="px-2 py-0.5 text-xs font-medium bg-slate-500/20 text-slate-400 rounded-full border border-slate-500/30 whitespace-nowrap">
-                  {t("Keep", "Behalten")}
-                </span>
-              )}
+              <span className={`px-2 py-0.5 text-xs font-medium rounded-full whitespace-nowrap ${recConfig.bgColor} ${recConfig.color} ${recConfig.borderColor} border`}>
+                {recConfig.icon} {language === "de" ? recConfig.de : recConfig.en}
+              </span>
             </div>
             
             {/* Price directly under title */}

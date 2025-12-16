@@ -1,0 +1,520 @@
+﻿adrenaline-shot|Adrenaline Shot|Quick Use
+advanced-arc-powercell|Advanced ARC Powercell|Topside Material
+advanced-electrical-components|Advanced Electrical Components|Refined Material
+advanced-mechanical-components|Advanced Mechanical Components|Advanced Material
+agave|Agave|Nature
+agave-juice|Agave Juice|Consumable
+air-freshener|Air Freshener|Trinket
+alarm-clock|Alarm Clock|Recyclable
+angled-grip-i|Angled Grip I|Modification
+angled-grip-ii|Angled Grip II|Modification
+angled-grip-ii-recipe|Angled Grip II Blueprint|Blueprint
+angled-grip-iii|Angled Grip III|Modification
+angled-grip-iii-recipe|Angled Grip III Blueprint|Blueprint
+antiseptic|Antiseptic|Refined Material
+anvil-recipe|Anvil Blueprint|Blueprint
+anvil-i|Anvil I|Weapon
+anvil-ii|Anvil II|Weapon
+anvil-iii|Anvil III|Weapon
+anvil-iv|Anvil IV|Weapon
+anvil-splitter|Anvil Splitter|Modification
+anvil-splitter-recipe|Anvil Splitter Blueprint|Blueprint
+aphelion-rifle|Aphelion Rifle|Weapon
+aphelion-rifle-blueprint|Aphelion Rifle Blueprint|Blueprint
+apricot|Apricot|Nature
+arc-alloy|ARC Alloy|Topside Material
+arc-circuitry|ARC Circuitry|Topside Material
+arc-coolant|ARC Coolant|Recyclable
+arc-flex-rubber|ARC Flex Rubber|Recyclable
+arc-motion-core|ARC Motion Core|Topside Material
+arc-performance-steel|ARC Performance Steel|Recyclable
+arc-powercell|ARC Powercell|Topside Material
+arc-synthetic-resin|ARC Synthetic Resin|Recyclable
+arc-thermo-lining|ARC Thermo Lining|Recyclable
+arpeggio-i|Arpeggio I|Weapon
+arpeggio-ii|Arpeggio II|Weapon
+arpeggio-iii|Arpeggio III|Weapon
+arpeggio-iv|Arpeggio IV|Weapon
+assorted-seeds|Assorted Seeds|Nature
+aviator-outfit|Aviator (Outfit)|Misc
+bag-radio-renegade-variant|Bag (Radio Renegade Variant)|Misc
+banana-backpack-charm|Banana (Backpack Charm)|Misc
+bandage|Bandage|Quick Use
+barricade-kit|Barricade Kit|Quick Use
+barricade-kit-recipe|Barricade Kit Blueprint|Blueprint
+bastion-part|Bastion Cell|Recyclable
+battery|Battery|Topside Material
+bettina-blueprint|Bettina Blueprint|Blueprint
+bettina-i|Bettina I|Weapon
+bettina-ii|Bettina II|Weapon
+bettina-iii|Bettina III|Weapon
+bettina-iv|Bettina IV|Weapon
+bicycle-pump|Bicycle Pump|Recyclable
+binoculars|Binoculars|Gadget
+bison-driver|Bison Driver|Recyclable
+black-eye-face-style|Black Eye (Face Style)|Misc
+black-hiker-colour|Black (Hiker Colour)|Misc
+black-and-white-origin-color|Black & White (Origin Color)|Misc
+blaze-grenade|Blaze Grenade|Throwable
+blaze-grenade-blueprint|Blaze Grenade Blueprint|Blueprint
+blaze-grenade-trap|Blaze Grenade Trap|Quick Use
+bloated-tuna-can|Bloated Tuna Can|Trinket
+blue-gate-cellar-key|Blue Gate Cellar Key|Key
+blue-gate-communication-tower-key|Blue Gate Communication Tower Key|Key
+blue-gate-confiscation-room-key|Blue Gate Confiscation Room Key|Key
+blue-gate-village-key|Blue Gate Village Key|Key
+blue-light-stick|Blue Light Stick|Quick Use
+blue-light-stick-blueprint|Blue Light Stick Blueprint|Blueprint
+blue-radio-renegade-color|Blue (Radio Renegade Color)|Misc
+blue-yellow-aviator-color|Blue Yellow (Aviator Color)|Misc
+bobcat-i-recipe|Bobcat Blueprint|Blueprint
+bobcat-i|Bobcat I|Weapon
+bobcat-ii|Bobcat II|Weapon
+bobcat-iii|Bobcat III|Weapon
+bobcat-iv|Bobcat IV|Weapon
+bombardier-cell|Bombardier Cell|Recyclable
+bow-and-arrow-emote|Bow and Arrow (Emote)|Misc
+breathtaking-snow-globe|Breathtaking Snow Globe|Trinket
+briefcase-backpack-attachment|Briefcase (Backpack Attachment)|Misc
+broken-flashlight|Broken Flashlight|Recyclable
+broken-guidance-system|Broken Guidance System|Recyclable
+broken-handcuffs|Broken Handcuffs|Recyclable
+broken-handheld-radio|Broken Handheld Radio|Recyclable
+broken-riot-shield|Broken Riot Shield|Recyclable
+broken-taser|Broken Taser|Recyclable
+burgerboy-backpack-charm|Burgerboy (Backpack Charm)|Misc
+buried-city-hospital-key|Buried City Hospital Key|Key
+buried-city-jkv-employee-access-card|Buried City JKV Employee Access Card|Key
+buried-city-residential-master-key|Buried City Residential Master Key|Key
+buried-city-town-hall-key|Buried City Town Hall Key|Key
+burltetta-recipe|Burletta Blueprint|Blueprint
+burletta-i|Burletta I|Weapon
+burletta-ii|Burletta II|Weapon
+burletta-iiii|Burletta III|Weapon
+burletta-iv|Burletta IV|Weapon
+burned-arc-circuitry|Burned ARC Circuitry|Recyclable
+camera-lens|Camera Lens|Recyclable
+candleberries|Candleberries|Nature
+candle-holder|Candle Holder|Recyclable
+canister|Canister|Topside Material
+cans-backpack-attachment|Cans (Backpack Attachment)|Cosmetic
+cat-bed|Cat Bed|Trinket
+cheer-emote|Cheer (Emote)|Misc
+chemicals|Chemicals|Basic Material
+coffee-pot|Coffee Pot|Trinket
+combat-mk-1|Combat Mk. 1|Augment
+combat-mk-2|Combat Mk. 2|Augment
+combat-mk-3-aggressive|Combat Mk. 3 (Aggressive)|Augment
+combat-mk3-aggressive-blueprint|Combat Mk.3 (Aggressive) Blueprint|Blueprint
+combat-mk3-flanking|Combat Mk.3 (Flanking) |Augment
+combat-mk-3-flanking|Combat Mk. 3 (Flanking) Blueprint|Blueprint
+compensator-i|Compensator I|Modification
+compensator-ii|Compensator II|Modification
+compensator-ii-recipe|Compensator II Blueprint|Blueprint
+compensator-iii|Compensator III|Modification
+compensator-iii-recipe|Compensator III Blueprint|Blueprint
+complex-gun-parts|Complex Gun Parts|Topside Material
+complex-gun-parts-blueprint|Complex Gun Parts Blueprint|Blueprint
+coolant|Coolant|Recyclable
+cooling-coil|Cooling Coil|Recyclable
+cooling-fan|Cooling Fan|Recyclable
+cracked-bioscanner|Cracked Bioscanner|Recyclable
+crimson-racer-aviator-colour|Crimson Racer (Aviator Colour)|Misc
+crude-explosives|Crude Explosives|Refined Material
+crumpled-plastic-bottle|Crumpled Plastic Bottle|Recyclable
+damaged-arc-motion-core|Damaged ARC Motion Core|Recyclable
+damaged-arc-powercell|Damaged ARC Powercell|Recyclable
+damaged-fireball-burner|Damaged Fireball Burner|Recyclable
+damaged-heat-sink|Damaged Heat Sink|Recyclable
+danaged-hornet-driver|Damaged Hornet Driver|Recyclable
+damaged-rocketeer-part|Damaged Rocketeer Driver|Recyclable
+damaged-tick-pod|Damaged Tick Pod|Recyclable
+damaged-wasp-driver|Damaged Wasp Driver|Recyclable
+dam-control-center-tower-key|Dam Control Center Tower Key|Key
+dam-staff-room-key|Dam Staff Room Key|Key
+dam-surveillance-key|Dam Surveillance Key|Key
+dam-testing-annex-key|Dam Testing Annex Key|Key
+dam-utility-key|Dam Utility Key|Quest Item
+dart-board|Dart Board|Trinket
+deadline|Deadline|Quick Use
+defibrillator|Defibrillator|Quick Use
+defibrillator-recipe|Defibrillator Blueprint|Blueprint
+deflated-football|Deflated Football|Recyclable
+degraded-arc-rubber|Degraded ARC Rubber|Recyclable
+diving-googles|Diving Goggles|Recyclable
+dog-collar|Dog Collar|Recyclable
+door-blocker|Door Blocker|Quick Use
+door-blocker-recipe|Door Blocker Blueprint|Blueprint
+dried-out-arc-resin|Dried-Out ARC Resin|Recyclable
+duct-tape-recipe|Duct Tape|Topside Material
+durable-cloth|Durable Cloth|Refined Material
+electrical-components|Electrical Components|Refined Material
+empty-wine-bottle|Empty Wine Bottle|Trinket
+energy-ammo-recipe|Energy Ammo Blueprint|Blueprint
+energy-ammo|Energy Clip|Ammunition
+equalizer-i|Equalizer|Weapon
+equalizer-recipe|Equalizer Blueprint|Blueprint
+esr-analyzer|ESR Analyzer|Quest Item
+exodus-modules|Exodus Modules|Topside Material
+expired-pasta|Expired Pasta|Trinket
+expired-respirator|Expired Respirator|Recyclable
+explosive-compound|Explosive Compound|Refined Material
+explosive-mine|Explosive Mine|Quick Use
+explosive-mine-blueprint|Explosive Mine Blueprint|Blueprint
+extended-barrel|Extended Barrel|Modification
+extended-barrel-recipe|Extended Barrel Blueprint|Blueprint
+extended-light-mag-i|Extended Light Mag I|Modification
+extended-light-mag-ii|Extended Light Mag II|Modification
+extended-light-mag-ii-recipe|Extended Light Mag II Blueprint|Blueprint
+extended-light-mag-iii|Extended Light Mag III|Modification
+extended-light-mag-iii-recipe|Extended Light Mag III Blueprint|Blueprint
+extended-medium-mag-i|Extended Medium Mag I|Modification
+extended-medium-mag-ii|Extended Medium Mag II|Modification
+extended-medium-mag-ii-recipe|Extended Medium Mag II Blueprint|Blueprint
+extended-medium-mag-iii|Extended Medium Mag III|Modification
+extended-medium-mag-iii-blueprint|Extended Medium Mag III Blueprint|Blueprint
+extended-shotgun-mag-i|Extended Shotgun Mag I|Modification
+extended-shotgun-mag-ii|Extended Shotgun Mag II|Modification
+extended-shotgun-mag-ii-recipe|Extended Shotgun Mag II Blueprint|Blueprint
+extended-shotgun-mag-iii|Extended Shotgun Mag III|Modification
+extended-shotgun-mag-iii-recipe|Extended Shotgun Mag III Blueprint|Blueprint
+fabric|Fabric|Basic Material
+faded-photograph|Faded Photograph|Trinket
+ferro-i|Ferro I|Weapon
+ferro-ii|Ferro II|Weapon
+ferro-iii|Ferro III|Weapon
+ferro-iv|Ferro IV|Weapon
+fertilizer|Fertilizer|Nature
+film-reel|Film Reel|Trinket
+fine-wristwatch|Fine Wristwatch|Trinket
+fireball-burner|Fireball Burner|Recyclable
+flame-spray|Flame Spray|Quick use
+flow-controller|Flow Controller|Recyclable
+flushing-terminal-key|Flushing Terminal Key|Trinket
+free-loadout-augment|Free Loadout Augment|Augment
+frequency-modulation-box|Frequency Modulation Box|Recyclable
+fried-motherboard|Fried Motherboard|Recyclable
+fruit-mix|Fruit Mix|Medical
+frying-pan|Frying Pan|Recyclable
+garlic-press|Garlic Press|Recyclable
+gas-grenade|Gas Grenade|Quick Use
+gas-grenade-trap|Gas Grenade Trap|Quick Use
+gas-mine|Gas Mine|Quick Use
+gas-mine-blueprint|Gas Mine Blueprint|Blueprint
+geiger-counter|Geiger Counter|Recyclable
+goggles-radio-renegade-variant|Goggles (Radio Renegade Variant)|Misc
+great-muullein|Great Mullein|Nature
+green-light-stick|Green Light Stick|Quick Use
+green-light-stick-blueprint|Green Light Stick Blueprint|Blueprint
+hairpin-i|Hairpin I|Weapon
+hairpin-ii|Hairpin II|Weapon
+hairpin-iii|Hairpin III|Weapon
+hairpin-iv|Hairpin IV|Weapon
+happy-jig-emote|Happy Jig (Emote)|Misc
+headphones|Headphones|Recyclable
+heavy-ammo|Heavy Ammo|Ammunition
+heavy-fuse-grenade-recipe|Heavy Fuse Grenade Blueprint|Blueprint
+heavy-fuze-grenade|Heavy Fuze Grenade|Quick Use
+heavy-gun-parts|Heavy Gun Parts|Topside Material
+heavy-gun-parts-recipe|Heavy Gun Parts Blueprint|Blueprint
+heavy-shield|Heavy Shield|Shield
+helmet-radio-renegade-variant|Helmet (Radio Renegade Variant)|Misc
+herbal-bandage|Herbal Bandage|Quick Use
+horizontal-grip|Horizontal Grip|Modification
+horizontal-grip-blueprint|Horizontal Grip Blueprint|Blueprint
+hornet-driver|Hornet Driver|Recyclable
+household-cleaner|Household Cleaner|Recyclable
+hullcracker-blueprint|Hullcracker Blueprint|Blueprint
+hullcracker-i|Hullcracker I|Weapon
+hullcracker-ii|Hullcracker II|Weapon
+hullcracker-iii|Hullcracker III|Weapon
+hullcracker-iv|Hullcracker IV |Weapon
+humidifier|Humidifier|Recyclable
+ice-cream-scooper|Ice Cream Scooper|Recyclable
+il-toro-recipe|Il Toro Blueprint|Blueprint
+il-toro-i|Il Toro I|Weapon
+il-toro-ii|Il Toro II|Weapon
+il-toro-iiii|Il Toro III|Weapon
+il-toro-iv|Il Toro IV|Weapon
+impure-arc-coolant|Impure ARC Coolant|Recyclable
+industrial-battery|Industrial Battery|Recyclable
+industrial-charger|Industrial Charger|Recyclable
+industrial-magnet|Industrial Magnet|Recyclable
+ion-sputter|Ion Sputter|Recyclable
+jolt-mine|Jolt Mine|Quick Use
+jolt-mine-recipe|Jolt Mine Blueprint|Blueprint
+junior-outfit|Junior (Outfit)|Cosmetic
+jupiter-i|Jupiter|Weapon
+jupiter-i-recipe|Jupiter Blueprint|Blueprint
+kettle-i|Kettle I|Weapon
+kettle-ii|Kettle II|Weapon
+kettle-iii|Kettle III|Weapon
+kettle-iv|Kettle IV|Weapon
+key-card|Key Card|Key
+kinetic-converter|Kinetic Converter|Modification
+kinetic-converter-recipe|Kinetic Converter Blueprint|Blueprint
+laboratory-reagents|Laboratory Reagents|Recyclable
+lances-mixtape-5th-edition|Lance's Mixtape (5th Edition)|Trinket
+laser-trap-fire-recipe|Laser Trap: Fire Blueprint|Blueprint
+laser-trap-gas-recipe|Laser Trap: Gas Blueprint|Blueprint
+laser-trap-lure-recipe|Laser Trap: Lure|Quick Use
+laser-trap-smoke-recipe|Laser Trap: Smoke|Quick Use
+launcher-ammo|Launcher Ammo|Ammunition
+launcher-ammo-blueprint|Launcher Ammo Blueprint|Blueprint
+leaper-pulse-unit|Leaper Pulse Unit|Throwable
+lemon|Lemon|Nature
+lidar-scanner|Lidar Scanner|Trinket
+light-ammo|Light Ammo|Ammunition
+light-bulb|Light Bulb|Trinket
+light-gun-parts|Light Gun Parts|Topside Material
+light-gun-parts-recipe|Light Gun Parts Blueprint|Blueprint
+light-impact-grenade|Light Impact Grenade|Quick Use
+light-shield|Light Shield|Shield
+lightweight-stock|Lightweight Stock|Modification
+lightweight-stock-recipe|Lightweight Stock Blueprint|Blueprint
+lil-smoke-grenade|Li'l Smoke Grenade|Quick Use
+looting-mk-1|Looting Mk. 1|Augment
+looting-mk-2|Looting Mk. 2|Augment
+looting-mk-3-cautious|Looting MK. 3 (Cautious)|Augment
+looting-mk-3-survivor|Looting MK. 3 (Survivor)|Augment
+looting-mk-3-survivor-blueprint|Looting MK. 3 (Survivor) Blueprint|Blueprint
+lure-grenade|Lure Grenade|Quick Use
+lure-grenade-recipe|Lure Grenade Blueprint|Blueprint
+lure-grenade-trap|Lure Grenade Trap|Quick Use
+magnet|Magnet|Topside Material
+magnetic-accelerator|Magnetic Accelerator|Refined Material
+magnetron|Magnetron|Recyclable
+mastery-medal-backpack-charm|Mastery Medal (Backpack Charm)|Misc
+matriarch-reactor|Matriarch Reactor|Recyclable
+mechanical-components|Mechanical Components|Refined Material
+medium-ammo|Medium Ammo|Ammunition
+medium-gun-parts|Medium Gun Parts|Topside Material
+medium-gun-parts-recipe|Medium Gun Parts Blueprint|Blueprint
+medium-shield|Medium Shield|Shield
+metal-brackets|Metal Brackets|Recyclable
+metal-parts|Metal Parts|Basic Material
+microscope|Microscope|Recyclable
+mini-centrifuge|Mini Centrifuge|Recyclable
+mod-components|Mod Components|Refined Material
+moss|Moss|Topside Material
+motor|Motor|Recyclable
+mushroom|Mushroom|Nature
+music-album|Music Album|Trinket
+music-box|Music Box|Trinket
+muzzle-brake-i|Muzzle Brake I|Modification
+muzzle-brake-ii|Muzzle Brake II|Modification
+muzzle-brake-ii-recipe|Muzzle Brake II Blueprint|Blueprint
+muzzle-brake-iii|Muzzle Brake III|Modification
+muzzle-brake-iii-recipe|Muzzle Brake III Blueprint|Blueprint
+noisemaker|Noisemaker|Quick Use
+deadline-blueprint|not-in-game-Deadline Blueprint|Blueprint
+number-plate|Number Plate|Recyclable
+oil|Oil|Topside Material
+olives|Olives|Nature
+orange-camo-origin-outfit|Orange Camo (Origin Outfit)|Misc
+osprey-recipe|Osprey Blueprint|Blueprint
+osprey-i|Osprey I|Weapon
+osprey-ii|Osprey II|Weapon
+osprey-iii|Osprey III|Weapon
+osprey-iv|Osprey IV|Weapon
+padded-stock|Padded Stock|Modification
+padded-stock-recipe|Padded Stock Blueprint|Blueprint
+painted-box|Painted Box|Trinket
+patrol-car-key|Patrol Car Key|Key
+patrol-outfit|Patrol (Outfit)|Misc
+photoelectric-cloak|Photoelectric Cloak|Quick Use
+plastic-parts|Plastic Parts|Basic Material
+playing-cards|Playing Cards|Trinket
+polluted-air-filter|Polluted Air Filter|Recyclable
+pop-trigger|Pop Trigger|Recyclable
+portable-television|Portable TV|Recyclable
+poster-natural-wonder|Poster of Natural Wonder|Trinket
+pottery|Pottery|Trinket
+power-bank|Power Bank|Recyclable
+power-cable|Power Cable|Recyclable
+power-rod|Power Rod|Advanced Material
+power-rod-recipe|Power Rod Blueprint|Blueprint
+prickly-pear|Prickly Pear|Nature
+processor|Processor|Topside Material
+projector|Projector|Recyclable
+pulse-mine|Pulse Mine|Quick Use
+pulse-mine-blueprint|Pulse Mine Blueprint|Blueprint
+queen-reactor|Queen Reactor|Recyclable
+radio|Radio|Recyclable
+radio-relay|Radio Relay|Recyclable
+radio-renegade-outfit|Radio Renegade (Outfit)|Misc
+raider-hatch-key|Raider Hatch Key|Key
+rattler-i|Rattler I|Weapon
+rattler-ii|Rattler II|Weapon
+rattler-iii|Rattler III|Weapon
+rattler-iv|Rattler IV|Weapon
+recorder|Recorder|Quick Use
+red-coral-jewelry|Red Coral Jewelry|Trinket
+red-light-stick|Red Light Stick|Quick Use
+red-light-stick-blueprint|Red Light Stick Blueprint|Blueprint
+refinement-1|Refinement 1|Refinement
+remote-control|Remote Control|Recyclable
+remote-raider-flare|Remote Raider Flare|Quick Use
+remote-raider-flare-blueprint|Remote Raider Flare Blueprint|Blueprint
+renegade-recipe|Renegade Blueprint|Blueprint
+renegade-i|Renegade I|Weapon
+renegade-ii|Renegade II|Weapon
+renegade-iii|Renegade III|Weapon
+renegade-iv|Renegade IV|Weapon
+resin|Resin|Nature
+ripped-safety-vest|Ripped Safety Vest|Recyclable
+rocketeer-part|Rocketeer Driver|Recyclable
+rocket-thruster|Rocket Thruster|Recyclable
+roots|Roots|Nature
+rope|Rope|Topside Material
+rosary|Rosary|Trinket
+rotary-encoder|Rotary Encoder|Recyclable
+rubber-duck|Rubber Duck|Trinket
+rubber-pad|Rubber Pad|Recyclable
+rubber-parts-recipe|Rubber Parts|Basic Material
+ruined-accordion|Ruined Accordion|Recyclable
+ruined-augment|Ruined Augment|Recyclable
+ruined-baton|Ruined Baton|Recyclable
+ruined-handcuffs|Ruined Handcuffs|Recyclable
+ruined-parachute|Ruined Parachute|Recyclable
+ruined-riot-shield|Ruined Riot Shield|Recyclable
+ruined-tactical-vest|Ruined Tactical Vest|Recyclable
+rusted-bolts|Rusted Bolts|Recyclable
+rusted-gear|Rusted Gear|Recyclable
+rusted-shut-medical-kit|Rusted Shut Medical Kit|Recyclable
+rusted-tools|Rusted Tools|Recyclable
+rusty-arc-steel|Rusty ARC Steel|Recyclable
+sample-cleaner|Sample Cleaner|Recyclable
+seeker-grenade|Seeker Grenade|Quick Use
+seeker-grenade-blueprint|Seeker Grenade Blueprint|Blueprint
+sensors-recipe|Sensors|Topside Material
+sentinel-part|Sentinel Firing Core|Recyclable
+shield-recharger|Shield Recharger|Quick Use
+shotgun-ammo|Shotgun ammo|Ammunition
+shotgun-choke-i|Shotgun Choke I|Modification
+shotgun-choke-ii|Shotgun Choke II|Modification
+shotgun-choke-ii-recipe|Shotgun Choke II Blueprint|Blueprint
+shotgun-choke-iii|Shotgun Choke III|Modification
+shotgun-choke-iii-recipe|Shotgun Choke III Blueprint|Blueprint
+shotgun-gun-parts|Shotgun Parts|Material
+shotgun-parts-recipe|Shotgun Parts Blueprint|Blueprint
+shotgun-silencer|Shotgun Silencer|Mods
+shotgun-silencer-blueprint|Shotgun Silencer Blueprint|Blueprint
+showstopper|Showstopper|Throwable
+showstopper-blueprint|Showstopper Blueprint|Blueprint
+shrapnel-grenade|Shrapnel Grenade|Throwable
+shredder-gyro|Shredder Gyro|Recyclable
+signal-amplifier|Signal Amplifier|Recyclable
+silencer-i|Silencer I|Modification
+silencer-i-recipe|Silencer I Blueprint|Blueprint
+silencer-ii|Silencer II|Modification
+silencer-ii-recipe|Silencer II Blueprint|Blueprint
+silencer-iii|Silencer III|Modification
+silencer-iii-recipe|Silencer III Blueprint|Blueprint
+silver-teaspoon-set|Silver Teaspoon Set|Trinket
+simple-gun-parts|Simple Gun Parts|Topside Material
+smoke-grenade|Smoke Grenade|Quick Use
+smoke-grenade-blueprint|Smoke Grenade Blueprint|Blueprint
+snap-blast-grenade|Snap Blast Grenade|Quick Use
+snap-hook|Snap Hook|Quick Use
+snap-hook-recipe|Snap Hook Blueprint|Blueprint
+snitch-scanner|Snitch Scanner|Recyclable
+spaceport-container-storage-key|Spaceport Container Storage Key|Key
+spaceport-ground-control-key|Spaceport Control Tower Key|Key
+spaceport-outskirts-bunker-key|Spaceport Outskirts Bunker Key|Key
+spaceport-trench-tower-key|Spaceport Trench Tower Key|Key
+spaceport-warehouse-key|Spaceport Warehouse Key|Key
+speaker-component|Speaker Component|Topside Material
+spectrometer|Spectrometer|Recyclable
+spectrum-analyzer|Spectrum Analyzer|Recyclable
+spotter-relay|Spotter Relay|Recyclable
+spring-cushion|Spring Cushion|Recyclable
+stable-stock-i|Stable Stock I|Modification
+stable-stock-ii|Stable Stock II|Modification
+stable-stock-ii-recipe|Stable Stock II Blueprint|Blueprint
+stable-stock-iii|Stable Stock III|Modification
+stable-stock-iii-recipe|Stable Stock III Blueprint|Blueprint
+statuette|Statuette|Trinket
+spring|Steel Spring|Topside Material
+stella-montis-archives-key|Stella Montis Archives Key|Key
+stella-montis-assembly-admin-key|Stella Montis Assembly Admin Key|Key
+stella-montis-medical-storage-key|Stella Montis Medical Storage Key|Key
+stella-montis-security-checkpoint-key|Stella Montis Security Checkpoint Key|Key
+sterilized-bandage|Sterilized Bandage|Quick Use
+sterilized-bandage-recipe|Sterilized Bandage Blueprint|Blueprint
+stitcher-i|Stitcher I|Weapon
+stitcher-ii|Stitcher II|Weapon
+stitcher-iii|Stitcher III|Weapon
+stitcher-iv|Stitcher IV|Weapon
+succulent-backpack-charm|Succulent (Backpack Charm)|Misc
+surge-shield-recharger|Surge Shield Recharger|Quick Use
+surveyor-vault|Surveyor Vault|Recyclable
+synthesized-fuel|Synthesized Fuel|Topside Material
+syringe|Syringe|Topside Material
+tactical-mk-1|Tactical Mk. 1|Augment
+tactical-mk-2|Tactical Mk. 2|Augment
+tactical-mk3-defensive|Tactical Mk.3 (Defensive)|Augment
+tactical-mk3-defensive-blueprint|Tactical MK.3 (Defensive) Blueprint|Blueprint
+tactical-mk-3-healing|Tactical Mk. 3 (Healing)|Augment
+tacical-mk3-healing-blueprint|Tactical MK.3 (Healing) Blueprint|Blueprint
+tagging-grenade|Tagging Grenade|Quick Use
+tagging-grenade-recipe|Tagging Grenade Blueprint|Blueprint
+tangerine-warden-color|Tangerine (Warden Color)|Misc
+tattered-arc-lining|Tattered ARC Lining|Recyclable
+tattered-clothes|Tattered Clothes|Recyclable
+telemetry-transceiver|Telemetry Transceiver|Recyclable
+tempest-i|Tempest I|Weapon
+tempest-i-recipe|Tempest I Blueprint|Blueprint
+tempest-ii|Tempest II|Weapon
+tempest-iii|Tempest III|Weapon
+tempest-iv|Tempest IV|Weapon
+thermostat|Thermostat|Recyclable
+tick-pod|Tick Pod|Recyclable
+toaster|Toaster|Recyclable
+torch-ginger|Torch Ginger|Material
+torn-blanket|Torn Blanket|Recyclable
+torn-book|Torn Book|Trinket
+torrent-i-recipe|Torrente Blueprint|Blueprint
+torrente-i|Torrente I|Weapon
+torrente-ii|Torrente II|Weapon
+torrente-iii|Torrente III|Weapon
+torrente-iv|Torrente IV|Weapon
+trailblazer-grenade|Trailblazer Grenade|Quick Use
+trailblazer-grenade-blueprint|Trailblazer Grenade Blueprint|Blueprint
+trigger-nade|Trigger Nade|Quick Use
+trigger-nade-recipe|Trigger Nade Blueprint|Blueprint
+turbo-pump|Turbo Pump|Recyclable
+unusable-weapon|Unusable Weapon|Recyclable
+vase|Vase|Trinket
+venator-recipe|Venator Blueprint|Blueprint
+venator-i|Venator I|Weapon
+venator-ii|Venator II|Weapon
+venator-iii|Venator III|Weapon
+venator-iv|Venator IV|Weapon
+vertical-grip-i|Vertical Grip I|Modification
+vertical-grip-ii|Vertical Grip II|Modification
+vertical-grip-ii-recipe|Vertical Grip II Blueprint|Blueprint
+vertical-grip-iii|Vertical Grip III|Modification
+vertical-grip-iii-recipe|Vertical Grip III Blueprint|Blueprint
+very-comfortable-pillow|Very Comfortable Pillow|Trinket
+vita-shot|Vita Shot|Quick Use
+vita-shot-recipe|Vita Shot Blueprint|Blueprint
+vita-spray|Vita Spray|Quick Use
+vita-spray-recipe|Vita Spray Blueprint|Blueprint
+volcanic-rock|Volcanic Rock|Misc
+voltage-converter|Voltage Converter|Topside Material
+vulcano-blueprint|Vulcano Blueprint|Blueprint
+vulcano-i|Vulcano I|Weapon
+vulcano-ii|Vulcano II|Weapon
+vulcano-iii|Vulcano III|Weapon
+vulcano-iv|Vulcano IV|Weapon
+warden-outfit|Warden (Outfit)|Misc
+wasp-driver|Wasp Driver|Recyclable
+water-filter|Water Filter|Recyclable
+water-pump|Water Pump|Recyclable
+wires-recipe|Wires|Topside Material
+wolfpack|WolfPack|Quick Use
+wolfpack-recipe|Wolfpack Blueprint|Blueprint
+yellow-light-stick|Yellow Light Stick|Quick Use
+yellow-light-stick-blueprint|Yellow Light Stick Blueprint|Blueprint
+zipline|Zipline|Quick Use

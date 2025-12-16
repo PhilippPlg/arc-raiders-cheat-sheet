@@ -1,6 +1,6 @@
 "use client";
 
-import { FilterState, CATEGORY_LABELS, RARITY_LABELS, ItemCategory, ItemRarity, HIDDEN_BY_DEFAULT } from "@/types";
+import { FilterState, CATEGORY_LABELS, RARITY_LABELS, ItemCategory, ItemRarity, HIDDEN_BY_DEFAULT, ItemRecommendation, RECOMMENDATION_CONFIG } from "@/types";
 import { useLanguage } from "@/contexts/LanguageContext";
 
 interface FilterBarProps {
@@ -64,6 +64,26 @@ export function FilterBar({ filters, onFilterChange }: FilterBarProps) {
         </select>
       </div>
 
+      {/* Recommendation Filter */}
+      <div className="flex flex-col gap-1.5">
+        <label className="text-xs font-medium text-slate-400 uppercase tracking-wider">
+          {t("Recommendation", "Empfehlung")}
+        </label>
+        <select
+          value={filters.recommendation}
+          onChange={(e) => updateFilter("recommendation", e.target.value as ItemRecommendation)}
+          className="px-3 py-2 bg-slate-800 border border-slate-600 rounded-lg text-slate-200
+                     focus:outline-none focus:border-cyan-500 cursor-pointer min-w-[140px]"
+        >
+          <option value="all">{t("All", "Alle")}</option>
+          {(Object.entries(RECOMMENDATION_CONFIG) as [string, typeof RECOMMENDATION_CONFIG.sell][]).map(([key, config]) => (
+            <option key={key} value={key}>
+              {config.icon} {language === "de" ? config.de : config.en}
+            </option>
+          ))}
+        </select>
+      </div>
+
       {/* Show Weapons Toggle */}
       <div className="flex flex-col gap-1.5">
         <label className="text-xs font-medium text-slate-400 uppercase tracking-wider">
@@ -106,6 +126,7 @@ export function FilterBar({ filters, onFilterChange }: FilterBarProps) {
               search: filters.search,
               category: "all",
               rarity: "all",
+              recommendation: "all",
               showWeapons: false,
               showBlueprints: false,
             })
