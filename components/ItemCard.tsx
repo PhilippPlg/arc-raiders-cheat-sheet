@@ -1,6 +1,6 @@
 "use client";
 
-import { Item, CATEGORY_LABELS, RARITY_LABELS, RARITY_COLORS } from "@/types";
+import { Item, CATEGORY_LABELS, RARITY_LABELS, RARITY_COLORS, SAFE_TO_SELL_CATEGORIES } from "@/types";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { ItemImage } from "./ItemImage";
 
@@ -12,11 +12,12 @@ export function ItemCard({ item }: ItemCardProps) {
   const { language, t } = useLanguage();
   const rarityColor = RARITY_COLORS[item.rarity];
 
-  const itemName = language === "de" ? item.nameDE : item.name;
-  const itemNotes = language === "de" ? item.notesDE : item.notes;
-  const itemUsedFor = language === "de" ? item.usedForDE : item.usedFor;
+  const itemName = language === "de" && item.nameDE ? item.nameDE : item.name;
+  const itemNotes = language === "de" ? item.notesDE : undefined;
   const categoryLabel = language === "de" ? CATEGORY_LABELS[item.category].de : CATEGORY_LABELS[item.category].en;
   const rarityLabel = language === "de" ? RARITY_LABELS[item.rarity].de : RARITY_LABELS[item.rarity].en;
+  
+  const isSafeToSell = SAFE_TO_SELL_CATEGORIES.includes(item.category);
 
   return (
     <div
@@ -38,7 +39,8 @@ export function ItemCard({ item }: ItemCardProps) {
         <div className="flex gap-3 mb-3">
           {/* Item Image */}
           <ItemImage
-            imageUrl={item.imageUrl}
+            itemId={item.id}
+            imageUrl={item.icon}
             itemName={itemName}
             category={item.category}
             rarity={item.rarity}
@@ -51,22 +53,29 @@ export function ItemCard({ item }: ItemCardProps) {
               <h3 className="text-lg font-semibold text-slate-100 group-hover:text-cyan-400 transition-colors truncate">
                 {itemName}
               </h3>
-              {item.safeToSell ? (
+              {isSafeToSell ? (
                 <span className="px-2 py-0.5 text-xs font-medium bg-green-500/20 text-green-400 rounded-full border border-green-500/30 whitespace-nowrap">
                   {t("Sell ✓", "Verkaufen ✓")}
                 </span>
               ) : (
-                <span className="px-2 py-0.5 text-xs font-medium bg-red-500/20 text-red-400 rounded-full border border-red-500/30 whitespace-nowrap">
-                  {t("Keep!", "Behalten!")}
+                <span className="px-2 py-0.5 text-xs font-medium bg-slate-500/20 text-slate-400 rounded-full border border-slate-500/30 whitespace-nowrap">
+                  {t("Keep", "Behalten")}
                 </span>
               )}
             </div>
             
             {/* Price directly under title */}
-            <div className="flex items-center gap-1 mt-1">
-              <span className="text-yellow-400 font-bold text-sm">
-                {item.sellPrice > 0 ? `$${item.sellPrice.toLocaleString("en-US")}` : t("Not sellable", "Nicht verkaufbar")}
-              </span>
+            <div className="flex items-center gap-2 mt-1">
+              {item.value > 0 && (
+                <span className="text-yellow-400 font-bold text-sm">
+                  ${item.value.toLocaleString("en-US")}
+                </span>
+              )}
+              {item.weight > 0 && (
+                <span className="text-slate-500 text-xs">
+                  {item.weight}kg
+                </span>
+              )}
             </div>
           </div>
         </div>
@@ -86,44 +95,29 @@ export function ItemCard({ item }: ItemCardProps) {
           <span className="px-2 py-0.5 text-xs font-medium bg-slate-700/50 text-slate-300 rounded-full border border-slate-600/50">
             {categoryLabel}
           </span>
-          {item.recyclable && (
+          {item.category === "recyclable" && (
             <span className="px-2 py-0.5 text-xs font-medium bg-cyan-500/20 text-cyan-400 rounded-full border border-cyan-500/30">
               ♻ {t("Recyclable", "Recycelbar")}
             </span>
           )}
+          {item.stackSize > 1 && (
+            <span className="px-2 py-0.5 text-xs font-medium bg-slate-600/50 text-slate-300 rounded-full border border-slate-500/30">
+              Stack: {item.stackSize}
+            </span>
+          )}
         </div>
 
-        {/* Recycle Result */}
-        {item.recyclable && item.recycleResult && item.recycleResult.length > 0 && (
-          <div className="mb-3">
-            <span className="text-slate-400 text-sm block mb-1">{t("Recycle Result:", "Recycling-Ergebnis:")}</span>
-            <div className="flex flex-wrap gap-1">
-              {item.recycleResult.map((result, index) => (
-                <span
-                  key={index}
-                  className="px-2 py-0.5 text-xs bg-cyan-900/30 text-cyan-300 rounded border border-cyan-700/30"
-                >
-                  {result.amount}x {language === "de" ? result.itemDE : result.item}
-                </span>
-              ))}
-            </div>
-          </div>
+        {/* Description */}
+        {item.description && (
+          <p className="text-sm text-slate-400 mb-2 line-clamp-2">
+            {item.description}
+          </p>
         )}
 
-        {/* Used For */}
-        {itemUsedFor && itemUsedFor.length > 0 && (
-          <div className="mb-3">
-            <span className="text-slate-400 text-sm block mb-1">{t("Used for:", "Verwendet für:")}</span>
-            <div className="flex flex-wrap gap-1">
-              {itemUsedFor.map((use, index) => (
-                <span
-                  key={index}
-                  className="px-2 py-0.5 text-xs bg-purple-900/30 text-purple-300 rounded border border-purple-700/30"
-                >
-                  {use}
-                </span>
-              ))}
-            </div>
+        {/* Workbench */}
+        {item.workbench && (
+          <div className="text-xs text-purple-400 mb-2">
+            🔧 {t("Workbench:", "Werkbank:")} {item.workbench}
           </div>
         )}
 

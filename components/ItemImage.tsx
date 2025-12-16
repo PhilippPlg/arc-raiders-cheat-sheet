@@ -1,11 +1,11 @@
 "use client";
 
-import { useState } from "react";
-import Image from "next/image";
+import { useState, useEffect, useRef } from "react";
 import { ItemCategory, RARITY_COLORS, ItemRarity } from "@/types";
 import { CategoryIcon } from "./CategoryIcon";
 
 interface ItemImageProps {
+  itemId: string;
   imageUrl?: string;
   itemName: string;
   category: ItemCategory;
@@ -14,6 +14,7 @@ interface ItemImageProps {
 }
 
 export function ItemImage({ 
+  itemId,
   imageUrl, 
   itemName, 
   category, 
@@ -22,14 +23,25 @@ export function ItemImage({
 }: ItemImageProps) {
   const [hasError, setHasError] = useState(false);
   const [isLoading, setIsLoading] = useState(true);
+  const imgRef = useRef<HTMLImageElement>(null);
 
   const rarityColor = RARITY_COLORS[rarity];
+  
+  // Use provided imageUrl from API directly
+  const finalImageUrl = imageUrl;
 
-  // Show fallback if no URL or error loading
-  if (!imageUrl || hasError) {
+  // Check if image is already loaded (from cache)
+  useEffect(() => {
+    if (imgRef.current?.complete && imgRef.current?.naturalHeight > 0) {
+      setIsLoading(false);
+    }
+  }, [finalImageUrl]);
+
+  // Show fallback if no image URL or error loading
+  if (!finalImageUrl || hasError) {
     return (
       <div 
-        className="flex items-center justify-center rounded-lg bg-slate-800/50 border border-slate-700/50"
+        className="flex items-center justify-center rounded-lg bg-slate-800/50 border border-slate-700/50 flex-shrink-0"
         style={{ 
           width: size, 
           height: size,
@@ -43,7 +55,7 @@ export function ItemImage({
 
   return (
     <div 
-      className="relative rounded-lg overflow-hidden bg-slate-800/50 border border-slate-700/50"
+      className="relative rounded-lg overflow-hidden bg-slate-800/50 border border-slate-700/50 flex-shrink-0"
       style={{ 
         width: size, 
         height: size,
@@ -55,20 +67,20 @@ export function ItemImage({
           <div className="w-6 h-6 border-2 border-cyan-400/30 border-t-cyan-400 rounded-full animate-spin" />
         </div>
       )}
-      <Image
-        src={imageUrl}
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img
+        ref={imgRef}
+        src={finalImageUrl}
         alt={itemName}
         width={size}
         height={size}
-        className={`object-cover transition-opacity duration-300 ${isLoading ? 'opacity-0' : 'opacity-100'}`}
+        className={`object-contain w-full h-full transition-opacity duration-300 ${isLoading ? 'opacity-0' : 'opacity-100'}`}
         onLoad={() => setIsLoading(false)}
         onError={() => {
           setHasError(true);
           setIsLoading(false);
         }}
-        loading="lazy"
       />
     </div>
   );
 }
-

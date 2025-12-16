@@ -1,6 +1,6 @@
 "use client";
 
-import { FilterState, CATEGORY_LABELS, RARITY_LABELS, ItemCategory, ItemRarity } from "@/types";
+import { FilterState, CATEGORY_LABELS, RARITY_LABELS, ItemCategory, ItemRarity, HIDDEN_BY_DEFAULT } from "@/types";
 import { useLanguage } from "@/contexts/LanguageContext";
 
 interface FilterBarProps {
@@ -14,6 +14,13 @@ export function FilterBar({ filters, onFilterChange }: FilterBarProps) {
   const updateFilter = <K extends keyof FilterState>(key: K, value: FilterState[K]) => {
     onFilterChange({ ...filters, [key]: value });
   };
+
+  // Filter out hidden categories from dropdown
+  const visibleCategories = Object.entries(CATEGORY_LABELS).filter(
+    ([key]) => !HIDDEN_BY_DEFAULT.includes(key as ItemCategory) || 
+               (key === "weapon" && filters.showWeapons) ||
+               ((key === "blueprint" || key === "modification") && filters.showBlueprints)
+  );
 
   return (
     <div className="flex flex-wrap gap-4 p-4 bg-slate-800/30 rounded-xl border border-slate-700/50 backdrop-blur-sm">
@@ -29,7 +36,7 @@ export function FilterBar({ filters, onFilterChange }: FilterBarProps) {
                      focus:outline-none focus:border-cyan-500 cursor-pointer min-w-[140px]"
         >
           <option value="all">{t("All", "Alle")}</option>
-          {Object.entries(CATEGORY_LABELS).map(([key, labels]) => (
+          {visibleCategories.map(([key, labels]) => (
             <option key={key} value={key}>
               {language === "de" ? labels.de : labels.en}
             </option>
@@ -57,38 +64,38 @@ export function FilterBar({ filters, onFilterChange }: FilterBarProps) {
         </select>
       </div>
 
-      {/* Recyclable Filter */}
+      {/* Show Weapons Toggle */}
       <div className="flex flex-col gap-1.5">
         <label className="text-xs font-medium text-slate-400 uppercase tracking-wider">
-          {t("Recyclable", "Recycelbar")}
+          {t("Weapons", "Waffen")}
         </label>
-        <select
-          value={filters.recyclable}
-          onChange={(e) => updateFilter("recyclable", e.target.value as "all" | "yes" | "no")}
-          className="px-3 py-2 bg-slate-800 border border-slate-600 rounded-lg text-slate-200
-                     focus:outline-none focus:border-cyan-500 cursor-pointer min-w-[140px]"
+        <button
+          onClick={() => updateFilter("showWeapons", !filters.showWeapons)}
+          className={`px-3 py-2 border rounded-lg transition-all duration-200 min-w-[100px]
+            ${filters.showWeapons 
+              ? "bg-red-600/20 border-red-500/50 text-red-400" 
+              : "bg-slate-800 border-slate-600 text-slate-400"
+            }`}
         >
-          <option value="all">{t("All", "Alle")}</option>
-          <option value="yes">{t("Yes", "Ja")}</option>
-          <option value="no">{t("No", "Nein")}</option>
-        </select>
+          {filters.showWeapons ? t("Shown", "Angezeigt") : t("Hidden", "Versteckt")}
+        </button>
       </div>
 
-      {/* Safe to Sell Filter */}
+      {/* Show Blueprints Toggle */}
       <div className="flex flex-col gap-1.5">
         <label className="text-xs font-medium text-slate-400 uppercase tracking-wider">
-          {t("Safe to sell", "Sicher zu verkaufen")}
+          {t("Blueprints", "Baupläne")}
         </label>
-        <select
-          value={filters.safeToSell}
-          onChange={(e) => updateFilter("safeToSell", e.target.value as "all" | "yes" | "no")}
-          className="px-3 py-2 bg-slate-800 border border-slate-600 rounded-lg text-slate-200
-                     focus:outline-none focus:border-cyan-500 cursor-pointer min-w-[140px]"
+        <button
+          onClick={() => updateFilter("showBlueprints", !filters.showBlueprints)}
+          className={`px-3 py-2 border rounded-lg transition-all duration-200 min-w-[100px]
+            ${filters.showBlueprints 
+              ? "bg-blue-600/20 border-blue-500/50 text-blue-400" 
+              : "bg-slate-800 border-slate-600 text-slate-400"
+            }`}
         >
-          <option value="all">{t("All", "Alle")}</option>
-          <option value="yes">{t("Yes", "Ja")}</option>
-          <option value="no">{t("No", "Nein")}</option>
-        </select>
+          {filters.showBlueprints ? t("Shown", "Angezeigt") : t("Hidden", "Versteckt")}
+        </button>
       </div>
 
       {/* Reset Button */}
@@ -99,8 +106,8 @@ export function FilterBar({ filters, onFilterChange }: FilterBarProps) {
               search: filters.search,
               category: "all",
               rarity: "all",
-              recyclable: "all",
-              safeToSell: "all",
+              showWeapons: false,
+              showBlueprints: false,
             })
           }
           className="px-4 py-2 bg-orange-600/20 border border-orange-500/50 rounded-lg text-orange-400
