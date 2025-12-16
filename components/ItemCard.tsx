@@ -2,6 +2,7 @@
 
 import { Item, CATEGORY_LABELS, RARITY_LABELS, RARITY_COLORS } from "@/types";
 import { useLanguage } from "@/contexts/LanguageContext";
+import { ItemImage } from "./ItemImage";
 
 interface ItemCardProps {
   item: Item;
@@ -33,20 +34,41 @@ export function ItemCard({ item }: ItemCardProps) {
       />
 
       <div className="p-4">
-        {/* Header */}
-        <div className="flex justify-between items-start mb-3">
-          <h3 className="text-lg font-semibold text-slate-100 group-hover:text-cyan-400 transition-colors">
-            {itemName}
-          </h3>
-          {item.safeToSell ? (
-            <span className="px-2 py-0.5 text-xs font-medium bg-green-500/20 text-green-400 rounded-full border border-green-500/30">
-              {t("Sell ✓", "Verkaufen ✓")}
-            </span>
-          ) : (
-            <span className="px-2 py-0.5 text-xs font-medium bg-red-500/20 text-red-400 rounded-full border border-red-500/30">
-              {t("Keep!", "Behalten!")}
-            </span>
-          )}
+        {/* Header with Image */}
+        <div className="flex gap-3 mb-3">
+          {/* Item Image */}
+          <ItemImage
+            imageUrl={item.imageUrl}
+            itemName={itemName}
+            category={item.category}
+            rarity={item.rarity}
+            size={64}
+          />
+          
+          {/* Title and Status */}
+          <div className="flex-1 min-w-0">
+            <div className="flex justify-between items-start gap-2">
+              <h3 className="text-lg font-semibold text-slate-100 group-hover:text-cyan-400 transition-colors truncate">
+                {itemName}
+              </h3>
+              {item.safeToSell ? (
+                <span className="px-2 py-0.5 text-xs font-medium bg-green-500/20 text-green-400 rounded-full border border-green-500/30 whitespace-nowrap">
+                  {t("Sell ✓", "Verkaufen ✓")}
+                </span>
+              ) : (
+                <span className="px-2 py-0.5 text-xs font-medium bg-red-500/20 text-red-400 rounded-full border border-red-500/30 whitespace-nowrap">
+                  {t("Keep!", "Behalten!")}
+                </span>
+              )}
+            </div>
+            
+            {/* Price directly under title */}
+            <div className="flex items-center gap-1 mt-1">
+              <span className="text-yellow-400 font-bold text-sm">
+                {item.sellPrice > 0 ? `$${item.sellPrice.toLocaleString("en-US")}` : t("Not sellable", "Nicht verkaufbar")}
+              </span>
+            </div>
+          </div>
         </div>
 
         {/* Tags */}
@@ -69,14 +91,6 @@ export function ItemCard({ item }: ItemCardProps) {
               ♻ {t("Recyclable", "Recycelbar")}
             </span>
           )}
-        </div>
-
-        {/* Price */}
-        <div className="flex items-center gap-2 mb-3">
-          <span className="text-slate-400 text-sm">{t("Sell Price:", "Verkaufspreis:")}</span>
-          <span className="text-yellow-400 font-bold">
-            {item.sellPrice > 0 ? `$${item.sellPrice.toLocaleString("en-US")}` : t("Not sellable", "Nicht verkaufbar")}
-          </span>
         </div>
 
         {/* Recycle Result */}

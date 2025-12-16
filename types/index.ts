@@ -29,6 +29,7 @@ export interface Item {
   usedForDE?: string[];
   notes?: string;
   notesDE?: string;
+  imageUrl?: string;
 }
 
 export interface FilterState {
