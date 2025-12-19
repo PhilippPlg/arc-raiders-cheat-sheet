@@ -64,3 +64,6 @@ export function searchItems(items: Item[], query: string, language: "en" | "de" 
   });
 }
 
+
+
+

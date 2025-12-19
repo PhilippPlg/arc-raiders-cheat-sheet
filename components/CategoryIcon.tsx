@@ -71,3 +71,6 @@ export function CategoryIcon({ category, className = "w-8 h-8" }: CategoryIconPr
   );
 }
 
+
+
+
